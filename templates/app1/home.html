@@ -1,0 +1,61 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-
+    HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <div class='navbar navbar-default navbar-inverse'>
+        <div class='container'>
+
+            <a class='navbar-brand' href='/home'><img src="{% static 'images/logo.jpg' %}"
+                    style="width: 80px;height: 80px;" /></a>
+
+            <ul class="nav navbar-nav">
+                <li><a href="/home">
+                        <h1>Home</h1>
+                    </a></li>
+                <li><a href="/info/">
+                        <h1>HR MANAGER</h1>
+                    </a></li>
+                <li><a href="/emp/">
+                        <h1>EMPLOYEE</h1>
+                    </a></li>
+
+            </ul>
+        </div>
+    </div>
+    <center>
+        {% block body_block %}
+        <section class="main">
+        <div class="box1">
+        <img src="{% static 'images/banner.webp' %}" style="width: 100%; height: 600px;" />
+        </div>
+        <div class="box2">
+        <h2>Lorem Epsum</h2>
+        <p>Lorem Ipsum is the widely recognized standard for placeholder text in the printing, publishing, and digital design industries. Far from being random, nonsensical text, it originates from a 1st-century BC Latin literary work by Cicero, specifically sections from "De finibus bonorum et malorum" (The Extremes of Good and Evil). Since the 1500s, printers have used it to populate mock-ups to showcase fonts and layouts without the distraction of meaningful content. It was further popularized in the 1960s through Letraset dry-transfer sheets and later adopted into 1980s desktop publishing software like Aldus PageMaker, becoming a staple tool for designers.</p>
+        <p>To provide high-quality IT solutions that empower businesses through innovation, reliability, and excellence
+            while maintaining long-term relationships with our clients.
+            We design and develop responsive, secure, and high-performance websites using modern technologies tailored
+            to your business needs.
+            To become a trusted global IT partner known for delivering smart, efficient, and future-ready technology
+            solutions.</p>
+            <p>
+                The primary purpose of using Lorem Ipsum is to allow designers, developers, and clients to focus on the visual aspects of a project—such as font, color, and layout—rather than engaging with the text content itself. Without a, "normal distribution of letters" to simulate readable text, content placeholders can distract stakeholders or make a design look unfinished. By utilizing this standardized filler, designers can produce realistic prototypes while keeping the focus entirely on structural design, layout efficiency, and typography.
+            </p>
+            <p>
+                While the traditional Latin text remains the standard, the concept of Lorem Ipsum has evolved into a "full-service" industry of its own, with numerous generators offering thematic variations. Modern designers can use "Bacon Ipsum," "Cupcake Ipsum," or "Hipster Ipsum" to provide a thematic, yet nonsensical, feel to their drafts. Furthermore, digital tools like Microsoft Word and VS Code have built-in functionality to instantly generate Lorem Ipsum, making it an essential, enduring component of modern web design, app development, and print workflows.
+            </p>
+        </div>
+        {%endblock%}
+    </center>
+</body>
+
+</html>

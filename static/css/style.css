@@ -1,0 +1,109 @@
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    
+    }
+.box1{
+    height: 500px;
+    width: 50%;
+
+
+    }
+    .box2{
+    height: 600px;
+    width: 50%;
+
+    }
+.calander{
+    width:100%; 
+    text-align:center; 
+    background-color:rgb(213, 229, 159);
+    height: 600px;
+    }
+.table1{
+
+    width: 30%; 
+    height: 200px;
+    margin: auto;
+    }
+ .table{
+    width: 80%; 
+    height: 600px;
+    text-align: center;
+    background-color: rgb(201, 153, 118);
+    height: 600px;
+
+    }
+.line{
+    width: 60%; 
+    height: 300px;
+    margin: auto;
+    }
+.box3{
+    padding: 100px;;
+    width: 100%;
+    text-align: center;
+}
+.bg{
+    background-color:rgb(89, 157, 224)
+}
+.employeeform{
+    width:80%; 
+    height: 600px;
+    text-align: center; 
+    background-color:rgb(106, 103, 209);
+    padding: 100px;
+
+    }
+.holidayform{
+    width:100%;
+    height: 600px;
+    text-align:center; 
+    background-color:lightgreen;
+}
+.ele1,.ele2,.ele3,.ele4{
+    background-color: rgb(83, 210, 145);
+    width: 30%;
+    height: 50px;
+}
+.body{
+    background-color:rgb(226, 189, 226);
+}
+.info{
+    padding: 100px;
+    width:100%; 
+    height: 600px;
+    text-align:center; 
+    }
+.news{
+    width:100%; 
+    height: 600px;
+    text-align:center;
+    background-color:rgb(212, 212, 88);
+    }
+.news1{
+    width:100%; 
+    height: 600px;
+    text-align:center;
+    background-color:rgb(131, 208, 242);
+    
+    }
+.table2{
+    width: 50%;
+     height: 200px; margin:auto;
+}
+.updateform {
+    width:40%;
+    text-align:center; 
+    background-color:blueviolet;
+}
+.navbar{
+    text-align: center;
+    background-color:rgba(204, 35, 69, 0.871);
+}
+.navbar h1{
+    color:white;
+    margin-right: 100px;
+}
